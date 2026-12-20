@@ -47,7 +47,10 @@ img {
     display: block;
 }
 
-/* HEADER */
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
 
 .site-header {
     background: var(--white);
@@ -55,15 +58,19 @@ img {
     position: sticky;
     top: 0;
     z-index: 1000;
+    box-shadow: 0 3px 12px rgba(0, 60, 30, .06);
 }
 
 .nav-wrap {
-    min-height: 85px;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 0;
+    padding-top: 15px;
 }
+
+/* NCCI BRANDING */
 
 .brand {
     display: flex;
@@ -71,6 +78,8 @@ img {
     gap: 12px;
     color: var(--deep-green);
     flex-shrink: 0;
+    width: 100%;
+    padding-bottom: 14px;
 }
 
 .brand-mark {
@@ -96,18 +105,27 @@ img {
     line-height: 1.4;
 }
 
+/* MAIN NAVIGATION */
+
 .main-nav {
     display: flex;
     align-items: center;
-    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 5px 23px;
+    padding: 10px 0 14px;
+    border-top: 1px solid var(--line);
 }
 
 .main-nav > a,
 .nav-item > a {
+    display: block;
     color: var(--ink);
     font-size: 12px;
     font-weight: 700;
-    padding: 12px 0;
+    padding: 9px 0;
+    white-space: nowrap;
 }
 
 .main-nav a:hover,
@@ -118,7 +136,7 @@ img {
 .nav-contact {
     background: var(--green);
     color: var(--white) !important;
-    padding: 11px 17px !important;
+    padding: 9px 15px !important;
     border-radius: 5px;
 }
 
@@ -135,11 +153,12 @@ img {
     position: absolute;
     top: 100%;
     left: 0;
-    min-width: 220px;
+    min-width: 230px;
     background: var(--white);
     box-shadow: 0 8px 25px rgba(0,0,0,.12);
     border-top: 3px solid var(--green);
     border-radius: 0 0 7px 7px;
+    z-index: 1001;
 }
 
 .dropdown a {
@@ -147,6 +166,7 @@ img {
     padding: 11px 15px;
     font-size: 13px;
     color: var(--ink);
+    white-space: normal;
 }
 
 .dropdown a:hover {
@@ -164,6 +184,8 @@ img {
     }
 }
 
+/* MOBILE MENU BUTTON */
+
 .menu-toggle {
     display: none;
     background: var(--green);
@@ -174,6 +196,7 @@ img {
     border-radius: 5px;
     cursor: pointer;
 }
+
 
 /* HERO */
 
@@ -515,29 +538,34 @@ img {
     color: #D7EADD;
 }
 
-/* MOBILE RESPONSIVENESS */
 
-@media (max-width: 1050px) {
-    .main-nav {
-        gap: 9px;
-    }
-
-    .main-nav > a,
-    .nav-item > a {
-        font-size: 11px;
-    }
-}
+/* =====================================
+   RESPONSIVE WEBSITE LAYOUT
+===================================== */
 
 @media (max-width: 850px) {
+
+    /* MOBILE HEADER */
+
+    .nav-wrap {
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 0;
+    }
+
+    .brand {
+        width: auto;
+        padding-bottom: 0;
+        flex: 1;
+    }
+
     .menu-toggle {
         display: block;
     }
 
-    .nav-wrap {
-        flex-wrap: wrap;
-        padding-top: 12px;
-        padding-bottom: 12px;
-    }
+    /* MOBILE NAVIGATION */
 
     .main-nav {
         display: none;
@@ -545,6 +573,9 @@ img {
         align-items: stretch;
         width: 100%;
         gap: 0;
+        padding: 10px 0;
+        margin-top: 12px;
+        border-top: 1px solid var(--line);
     }
 
     .main-nav.open {
@@ -554,22 +585,39 @@ img {
     .main-nav > a,
     .nav-item > a {
         display: block;
-        padding: 12px;
-        border-top: 1px solid var(--line);
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--line);
         font-size: 14px;
+        white-space: normal;
     }
+
+    .nav-contact {
+        margin-top: 8px;
+    }
+
+    /* MOBILE DROPDOWNS */
 
     .dropdown {
         display: none;
         position: static;
+        width: 100%;
+        min-width: 0;
         box-shadow: none;
         border-top: 1px solid var(--line);
+        border-radius: 0;
         padding-left: 15px;
     }
 
     .nav-item.open .dropdown {
         display: block;
     }
+
+    .dropdown a {
+        padding: 10px 15px;
+        font-size: 13px;
+    }
+
+    /* OTHER SECTIONS */
 
     .feature-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -581,6 +629,7 @@ img {
 }
 
 @media (max-width: 600px) {
+
     .container {
         width: 92%;
     }
@@ -612,7 +661,6 @@ img {
         align-items: flex-start;
     }
 }
-    
 
 
 /* NCCI HORIZONTAL HERO SLIDESHOW */
