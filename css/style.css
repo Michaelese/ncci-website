@@ -595,3 +595,42 @@ img {
     }
     
 
+/* HOMEPAGE HERO SLIDESHOW */
+
+.hero {
+    display: block;
+    min-height: 570px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-slides {
+    position: relative;
+    width: 100%;
+    min-height: 570px;
+}
+
+.hero-slide {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.8s ease;
+}
+
+.hero-slide.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+@media (max-width: 600px) {
+    .hero,
+    .hero-slides {
+        min-height: 620px;
+    }
+}
+   
