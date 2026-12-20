@@ -177,7 +177,7 @@ img {
 .nav-item.open .dropdown {
     display: block;
 }
-}
+
 
 /* MOBILE MENU BUTTON */
 
@@ -927,7 +927,7 @@ img {
     font-size: 20px;
     font-weight: 800;
 }
-}
+
 /* REDUCE PARTNER TILE HEIGHT ONLY */
 .partner-item {
     min-height: 75px;
