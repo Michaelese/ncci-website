@@ -4,7 +4,7 @@
 ===================================== */
 
 :root {
-    --green: #008348;
+    --green: #018345;
     --deep-green: #006B3C;
     --light-green: #EAF7EF;
     --lime: #A3E635;
@@ -177,8 +177,8 @@ img {
     min-height: 570px;
     background:
         linear-gradient(90deg,
-        rgba(0,75,43,.92),
-        rgba(0,131,72,.55)),
+        rgba(1,131,69,.95),
+        rgba(1,131,69,.70)),
         url("../assets/ncci-hero.jpg");
 
     background-position: center;
