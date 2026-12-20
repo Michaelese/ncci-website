@@ -51,41 +51,75 @@ navItems.forEach(function (item) {
 });
 
 
+
 // =====================================
 // HOMEPAGE FIVE-SLIDE SLIDESHOW
 // =====================================
 
 const heroSlides = document.querySelectorAll(".hero-slide");
 const slideDots = document.querySelectorAll(".slide-dot");
+const heroTrack = document.querySelector(".hero-slides");
 
 let currentSlide = 0;
 let slideTimer;
 
-function showSlide(index) {
+if (heroTrack && heroSlides.length > 0) {
 
-    if (!heroSlides.length) return;
+    const totalSlides = heroSlides.length;
 
-    // Keep index within the available slides
-    currentSlide = (index + heroSlides.length) % heroSlides.length;
+    // Set the track and slide widths
+    heroTrack.style.width = (totalSlides * 100) + "%";
 
-    // Hide all slides
     heroSlides.forEach(function (slide) {
-        slide.classList.remove("active");
+        slide.style.flex = "0 0 " + (100 / totalSlides) + "%";
+        slide.style.width = (100 / totalSlides) + "%";
     });
 
-    // Remove active state from all dots
-    slideDots.forEach(function (dot) {
-        dot.classList.remove("active");
-    });
+    function showSlide(index) {
 
-    // Show selected slide
-    heroSlides[currentSlide].classList.add("active");
+        currentSlide = (index + totalSlides) % totalSlides;
 
-    // Highlight matching dot
-    if (slideDots[currentSlide]) {
-        slideDots[currentSlide].classList.add("active");
+        // Move the entire slideshow horizontally
+        const movement = currentSlide * (100 / totalSlides);
+
+        heroTrack.style.transform = "translateX(-" + movement + "%)";
+
+        // Update active slide
+        heroSlides.forEach(function (slide, i) {
+            slide.classList.toggle("active", i === currentSlide);
+        });
+
+        // Update navigation dots
+        slideDots.forEach(function (dot, i) {
+            dot.classList.toggle("active", i === currentSlide);
+        });
     }
+
+    // Automatic sliding every 5 seconds
+    function startSlideshow() {
+
+        clearInterval(slideTimer);
+
+        slideTimer = setInterval(function () {
+            showSlide(currentSlide + 1);
+        }, 5000);
+    }
+
+    // Clickable navigation dots
+    slideDots.forEach(function (dot, index) {
+
+        dot.addEventListener("click", function () {
+            showSlide(index);
+            startSlideshow();
+        });
+
+    });
+
+    // Start slideshow
+    showSlide(0);
+    startSlideshow();
 }
+
 
 
 // AUTOMATIC SLIDE ROTATION
