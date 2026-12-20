@@ -1,13 +1,17 @@
-// NCCI WEBSITE JAVASCRIPT
 
-// Update copyright year
+// =====================================
+// NCCI WEBSITE JAVASCRIPT
+// =====================================
+
+// UPDATE COPYRIGHT YEAR
 const yearElement = document.getElementById("year");
 
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
 
-// Mobile menu toggle
+
+// MOBILE MENU TOGGLE
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
 
@@ -15,14 +19,14 @@ if (menuToggle && mainNav) {
     menuToggle.addEventListener("click", function () {
         mainNav.classList.toggle("open");
 
-        menuToggle.setAttribute(
-            "aria-expanded",
-            mainNav.classList.contains("open")
-        );
+        const isOpen = mainNav.classList.contains("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
     });
 }
 
-// Dropdown menus: clicking the heading opens the submenu
+
+// DROPDOWN MENUS
 const navItems = document.querySelectorAll(".nav-item");
 
 navItems.forEach(function (item) {
@@ -45,3 +49,76 @@ navItems.forEach(function (item) {
         });
     }
 });
+
+
+// =====================================
+// HOMEPAGE FIVE-SLIDE SLIDESHOW
+// =====================================
+
+const heroSlides = document.querySelectorAll(".hero-slide");
+const slideDots = document.querySelectorAll(".slide-dot");
+
+let currentSlide = 0;
+let slideTimer;
+
+function showSlide(index) {
+
+    if (!heroSlides.length) return;
+
+    // Keep index within the available slides
+    currentSlide = (index + heroSlides.length) % heroSlides.length;
+
+    // Hide all slides
+    heroSlides.forEach(function (slide) {
+        slide.classList.remove("active");
+    });
+
+    // Remove active state from all dots
+    slideDots.forEach(function (dot) {
+        dot.classList.remove("active");
+    });
+
+    // Show selected slide
+    heroSlides[currentSlide].classList.add("active");
+
+    // Highlight matching dot
+    if (slideDots[currentSlide]) {
+        slideDots[currentSlide].classList.add("active");
+    }
+}
+
+
+// AUTOMATIC SLIDE ROTATION
+function startSlideshow() {
+
+    clearInterval(slideTimer);
+
+    slideTimer = setInterval(function () {
+        showSlide(currentSlide + 1);
+    }, 5000);
+}
+
+
+// CLICKABLE SLIDE DOTS
+slideDots.forEach(function (dot, index) {
+
+    dot.addEventListener("click", function () {
+
+        showSlide(index);
+
+        // Restart timer after manual selection
+        startSlideshow();
+
+    });
+
+});
+
+
+// START SLIDESHOW
+if (heroSlides.length > 0) {
+
+    showSlide(0);
+
+    startSlideshow();
+
+}
