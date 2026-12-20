@@ -595,41 +595,49 @@ img {
     }
     
 
-/* HOMEPAGE HERO SLIDESHOW */
+/* NCCI HERO SLIDESHOW - LAYOUT FIX */
 
 .hero {
-    display: block;
+    display: block !important;
     min-height: 570px;
-    overflow: hidden;
     position: relative;
+    overflow: hidden;
 }
 
 .hero-slides {
-    position: relative;
+    display: grid;
     width: 100%;
     min-height: 570px;
 }
 
 .hero-slide {
-    position: absolute;
-    inset: 0;
-    display: flex;
+    grid-area: 1 / 1;
+    display: none !important;
+    position: relative;
+    min-height: 570px;
     align-items: center;
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-    transition: opacity 0.8s ease;
-}
-
-.hero-slide.active {
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
 }
 
+.hero-slide.active {
+    display: flex !important;
+}
+
+.hero .hero-content {
+    width: 90%;
+    margin: auto;
+}
+
+.hero .slide-indicators {
+    z-index: 10;
+}
+
 @media (max-width: 600px) {
     .hero,
-    .hero-slides {
+    .hero-slides,
+    .hero-slide {
         min-height: 620px;
     }
 }
