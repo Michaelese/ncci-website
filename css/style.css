@@ -596,7 +596,8 @@ img {
 }
     
 
-/* NCCI HERO SLIDESHOW - LAYOUT FIX */
+
+/* NCCI HORIZONTAL HERO SLIDESHOW */
 
 .hero {
     display: block !important;
@@ -606,24 +607,22 @@ img {
 }
 
 .hero-slides {
-    display: grid;
-    width: 100%;
+    display: flex;
+    width: 500%;
     min-height: 570px;
+    transition: transform 0.8s ease-in-out;
 }
 
 .hero-slide {
-    grid-area: 1 / 1;
-    display: none !important;
-    position: relative;
+    display: flex !important;
+    flex: 0 0 20%;
+    width: 20%;
     min-height: 570px;
     align-items: center;
+    position: relative;
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
-}
-
-.hero-slide.active {
-    display: flex !important;
 }
 
 .hero .hero-content {
@@ -642,4 +641,4 @@ img {
         min-height: 620px;
     }
 }
-   
+
