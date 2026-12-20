@@ -155,7 +155,8 @@ img {
 }
 
 .nav-item:hover .dropdown,
-.nav-item:focus-within .dropdown {
+.nav-item:focus-within .dropdown,
+.nav-item.open .dropdown {
     display: block;
 }
 
