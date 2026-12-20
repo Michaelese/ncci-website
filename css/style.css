@@ -177,11 +177,6 @@ img {
 .nav-item.open .dropdown {
     display: block;
 }
-
-@media (min-width: 851px) {
-    .nav-item:hover .dropdown {
-        display: block;
-    }
 }
 
 /* MOBILE MENU BUTTON */
