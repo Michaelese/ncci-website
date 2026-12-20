@@ -21,7 +21,7 @@ if (menuToggle && mainNav) {
     });
 }
 
-// Mobile dropdown navigation
+// Mobile dropdown menus
 const navItems = document.querySelectorAll(".nav-item");
 
 navItems.forEach(function (item) {
@@ -31,19 +31,18 @@ navItems.forEach(function (item) {
     if (link && dropdown) {
         link.addEventListener("click", function (event) {
             if (window.innerWidth <= 850) {
-                if (!item.classList.contains("open")) {
-                    event.preventDefault();
+                event.preventDefault();
 
-                    navItems.forEach(function (otherItem) {
-                        if (otherItem !== item) {
-                            otherItem.classList.remove("open");
-                        }
-                    });
+                const isOpen = item.classList.contains("open");
 
+                navItems.forEach(function (otherItem) {
+                    otherItem.classList.remove("open");
+                });
+
+                if (!isOpen) {
                     item.classList.add("open");
                 }
             }
         });
     }
 });
-
