@@ -154,10 +154,14 @@ img {
     color: var(--green);
 }
 
-.nav-item:hover .dropdown,
-.nav-item:focus-within .dropdown,
 .nav-item.open .dropdown {
     display: block;
+}
+
+@media (min-width: 851px) {
+    .nav-item:hover .dropdown {
+        display: block;
+    }
 }
 
 .menu-toggle {
