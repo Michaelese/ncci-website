@@ -764,3 +764,79 @@ img {
         padding: 55px 0;
     }
 }
+
+/* STAKEHOLDER LOGO LAYOUT */
+
+.stakeholders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.stakeholder-card {
+    min-height: 175px;
+    padding: 22px 15px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    text-align: center;
+    color: var(--deep-green);
+    font-size: 14px;
+    font-weight: 700;
+    box-shadow: 0 4px 15px rgba(0,80,40,.06);
+}
+
+.stakeholder-card img,
+.stakeholder-card .logo-placeholder {
+    width: 85px;
+    height: 65px;
+    object-fit: contain;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.stakeholder-card .logo-placeholder {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background: var(--green);
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 800;
+    border: 3px solid var(--lime);
+}
+
+.stakeholder-card span {
+    display: block;
+    line-height: 1.5;
+}
+
+@media (max-width: 850px) {
+    .stakeholders-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .stakeholders-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stakeholder-card {
+        min-height: 155px;
+        padding: 15px 8px;
+        font-size: 12px;
+    }
+
+    .stakeholder-card img {
+        width: 75px;
+        height: 55px;
+    }
+}
