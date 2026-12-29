@@ -1324,3 +1324,14 @@ img {
         flex-direction: column;
     }
 }
+
+/* FLOWCHART CAPTION */
+.flowchart-caption {
+    margin-top: 25px;
+    padding: 18px 10px 5px;
+    text-align: center;
+    color: var(--deep-green);
+    font-size: clamp(17px, 2.5vw, 23px);
+    font-weight: 800;
+    line-height: 1.5;
+}
