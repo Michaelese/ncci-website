@@ -978,3 +978,349 @@ img {
         padding: 25px 18px;
     }
 }
+
+/* =====================================
+   ABOUT US - THE CHAMBER PAGE
+===================================== */
+
+.chamber-banner {
+    background: linear-gradient(120deg, #006B3C, #018345);
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.chamber-banner p {
+    color: var(--lime);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.chamber-banner h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 10px;
+}
+
+.chamber-banner span {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.chamber-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+.chamber-intro {
+    max-width: 950px;
+    margin: auto;
+    text-align: center;
+}
+
+.chamber-label,
+.chamber-heading span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.chamber-intro h2 {
+    color: var(--deep-green);
+    font-size: 32px;
+    margin: 12px 0 22px;
+}
+
+.chamber-intro p,
+.statutory-section p,
+.strategic-content p {
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.statutory-section {
+    max-width: 950px;
+    margin: 55px auto 0;
+}
+
+.statutory-section h3 {
+    color: var(--deep-green);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.function-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.function-card {
+    display: flex;
+    gap: 15px;
+    align-items: flex-start;
+    padding: 22px;
+    background: var(--light-green);
+    border-left: 4px solid var(--green);
+    border-radius: 8px;
+}
+
+.function-number {
+    color: var(--green);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.function-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.closing-paragraph {
+    margin-top: 25px;
+}
+
+
+/* AFFILIATE ORGANIZATIONS */
+
+.affiliate-section {
+    padding: 65px 0;
+    background: var(--light-green);
+}
+
+.chamber-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.chamber-heading h2 {
+    color: var(--deep-green);
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 12px 0;
+}
+
+.chamber-heading p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.affiliate-image {
+    max-width: 850px;
+    margin: auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    box-shadow: 0 5px 20px rgba(0, 80, 40, 0.06);
+    text-align: center;
+}
+
+.affiliate-image img {
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+
+/* VISION AND MISSION */
+
+.vision-mission-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+.vision-mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.vision-card,
+.mission-card {
+    padding: 35px 30px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--light-green);
+    text-align: center;
+}
+
+.mission-card {
+    background: #ffffff;
+    border-top: 5px solid var(--green);
+}
+
+.vision-card {
+    border-top: 5px solid var(--lime);
+}
+
+.vm-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--green);
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.vision-card h2,
+.mission-card h2 {
+    color: var(--deep-green);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.vision-card p,
+.mission-card p {
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* STRATEGIC GOALS */
+
+.strategic-section {
+    padding: 65px 0;
+    background: #f7faf8;
+}
+
+.strategic-content {
+    max-width: 950px;
+    margin: auto;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 80, 40, 0.04);
+}
+
+.strategic-content p {
+    margin-bottom: 23px;
+}
+
+.strategic-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* PARTNERSHIP FLOWCHART */
+
+.partnership-flow-section {
+    padding: 65px 0;
+    background: var(--light-green);
+}
+
+.flowchart-image {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    box-shadow: 0 5px 20px rgba(0, 80, 40, 0.06);
+}
+
+.flowchart-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+
+/* ABOUT PAGE FOOTER */
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 35px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+
+.footer-content h3 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.footer-content p {
+    color: #d8e9de;
+    line-height: 1.7;
+    max-width: 480px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: var(--lime);
+}
+
+.footer-bottom {
+    padding: 18px 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+    color: #d8e9de;
+    font-size: 13px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    .chamber-banner {
+        padding: 45px 15px;
+    }
+
+    .chamber-section,
+    .affiliate-section,
+    .vision-mission-section,
+    .strategic-section,
+    .partnership-flow-section {
+        padding: 40px 0;
+    }
+
+    .function-list,
+    .vision-mission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .function-card {
+        padding: 18px;
+    }
+
+    .strategic-content {
+        padding: 22px 18px;
+    }
+
+    .affiliate-image,
+    .flowchart-image {
+        padding: 12px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
