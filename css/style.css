@@ -2184,3 +2184,490 @@ img {
         font-size: 13px;
     }
 }
+
+/* =========================================
+   NCCI MEMBERSHIP REGISTRATION PAGE
+========================================= */
+
+/* HERO */
+
+.membership-hero {
+    padding: 75px 20px;
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(120deg, #006B3C, #018345);
+}
+
+.membership-hero .eyebrow {
+    color: var(--lime);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.membership-hero h1 {
+    font-size: clamp(28px, 5vw, 44px);
+    margin-bottom: 18px;
+}
+
+.membership-hero p:not(.eyebrow) {
+    max-width: 750px;
+    margin: 0 auto 25px;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* SECTION HEADINGS */
+
+.membership-section-heading {
+    max-width: 850px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.membership-section-heading h2 {
+    color: var(--deep-green);
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.35;
+    margin-bottom: 14px;
+}
+
+.membership-section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+
+/* INTRODUCTION */
+
+.membership-intro {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.membership-intro > .container > p {
+    max-width: 900px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 2;
+    text-align: center;
+}
+
+
+/* STAKEHOLDERS */
+
+.membership-stakeholders {
+    padding: 70px 0;
+    background: #f5faf7;
+}
+
+.stakeholder-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0, 80, 40, 0.05);
+}
+
+.membership-table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.membership-table th {
+    padding: 17px 14px;
+    background: var(--deep-green);
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.membership-table td {
+    padding: 15px 14px;
+    color: var(--ink);
+    font-size: 13px;
+    line-height: 1.6;
+    border-bottom: 1px solid var(--line);
+}
+
+.membership-table tbody tr:nth-child(even) {
+    background: #f2f9f4;
+}
+
+.membership-table tbody tr:hover {
+    background: #e4f4e9;
+}
+
+.membership-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* PARTNERS */
+
+.membership-partners {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.membership-partner-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.membership-partner-card {
+    min-height: 170px;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    box-shadow: 0 5px 16px rgba(0, 80, 40, 0.06);
+}
+
+.membership-partner-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--light-green);
+    border: 2px solid var(--green);
+    color: var(--deep-green);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.membership-partner-card h3 {
+    color: var(--deep-green);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* MEMBERSHIP CLASSES */
+
+.membership-classes {
+    padding: 70px 0;
+    background: #f5faf7;
+}
+
+.membership-class-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.membership-class-card {
+    min-height: 165px;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--green);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 80, 40, 0.05);
+}
+
+.membership-class-number {
+    color: var(--green);
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.membership-class-card h3 {
+    color: var(--deep-green);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+/* MEMBERSHIP BENEFITS */
+
+.membership-benefits {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.membership-benefit-list {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.membership-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background: #f5faf7;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+}
+
+.membership-benefit span {
+    min-width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--green);
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.membership-benefit p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* MEMBERSHIP CRITERIA */
+
+.membership-criteria {
+    padding: 70px 0;
+    background: #f5faf7;
+}
+
+.membership-criteria-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.membership-criteria-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 80, 40, 0.05);
+}
+
+.criteria-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    background: var(--light-green);
+    border: 1px solid var(--green);
+    border-radius: 50%;
+    color: var(--deep-green);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.membership-criteria-card h3 {
+    color: var(--deep-green);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.membership-criteria-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* REGISTRATION PROCESS */
+
+.membership-process {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.membership-process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.membership-process-card {
+    padding: 30px 23px;
+    background: var(--light-green);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+}
+
+.process-number {
+    display: block;
+    color: var(--green);
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.membership-process-card h3 {
+    color: var(--deep-green);
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.membership-process-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* CALL TO ACTION */
+
+.membership-cta {
+    padding: 65px 20px;
+    background: linear-gradient(120deg, #006B3C, #018345);
+    color: #ffffff;
+    text-align: center;
+}
+
+.membership-cta h2 {
+    font-size: clamp(24px, 4vw, 34px);
+    margin-bottom: 15px;
+}
+
+.membership-cta p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .membership-class-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .membership-partner-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .membership-partner-card:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .membership-hero {
+        padding: 50px 18px;
+    }
+
+    .membership-intro,
+    .membership-stakeholders,
+    .membership-partners,
+    .membership-classes,
+    .membership-benefits,
+    .membership-criteria,
+    .membership-process {
+        padding: 45px 0;
+    }
+
+    .membership-intro > .container > p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .membership-section-heading {
+        margin-bottom: 28px;
+    }
+
+    .membership-partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .membership-partner-card:last-child {
+        grid-column: auto;
+    }
+
+    .membership-class-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .membership-class-card {
+        min-height: 140px;
+        padding: 18px 10px;
+    }
+
+    .membership-class-card h3 {
+        font-size: 13px;
+    }
+
+    .membership-benefit-list {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .membership-benefit {
+        padding: 16px 13px;
+        gap: 12px;
+    }
+
+    .membership-benefit p {
+        font-size: 13px;
+    }
+
+    .membership-criteria-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .membership-criteria-card {
+        padding: 23px 18px;
+    }
+
+    .membership-process-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .membership-process-card {
+        padding: 23px 18px;
+    }
+
+}
