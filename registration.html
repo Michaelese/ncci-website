@@ -1,0 +1,591 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Complete the Ndokwa Chamber of Commerce and Industry online membership registration form.">
+
+    <title>Registration Form | NCCI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="brand">
+            <div class="brand-mark">NCCI</div>
+            <div class="brand-text">
+                <strong>NDOKWA CHAMBER</strong>
+                <span>OF COMMERCE & INDUSTRY</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false">☰</button>
+
+        <nav class="main-nav">
+
+            <a href="index.html">Home</a>
+
+            <div class="nav-item">
+                <a href="about.html">About Us ▾</a>
+                <div class="dropdown">
+                    <a href="about.html">The Chamber</a>
+                    <a href="officers.html">Officers of the Chamber</a>
+                </div>
+            </div>
+
+            <a href="services.html">Our Services</a>
+
+            <div class="nav-item">
+                <a href="membership.html">Membership ▾</a>
+                <div class="dropdown">
+                    <a href="membership.html">Membership Registration</a>
+                    <a href="registration.html">Registration Form</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="industrial-hub.html">Industrial Hub ▾</a>
+                <div class="dropdown">
+                    <a href="kwale-ftz.html">Kwale Free Trade Zone</a>
+                    <a href="https://www.finelib.com/" target="_blank" rel="noopener">Trade & Investment Search</a>
+                    <a href="https://nairametrics.com/" target="_blank" rel="noopener">Business & Economic News</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="projects.html">Projects & Investments ▾</a>
+                <div class="dropdown">
+                    <a href="solar-energy.html">Renewable Solar Energy</a>
+                    <a href="https://www.finelib.com/" target="_blank" rel="noopener">Trade & Investment Search</a>
+                    <a href="https://nairametrics.com/" target="_blank" rel="noopener">Business & Economic News</a>
+                </div>
+            </div>
+
+            <div class="nav-item">
+                <a href="social-platforms.html">Social Platforms ▾</a>
+                <div class="dropdown">
+                    <a href="community-csr.html">Community CSR</a>
+                    <a href="chamber-diaspora.html">Chamber Diaspora</a>
+                    <a href="chamber-professionals.html">Chamber Professionals</a>
+                    <a href="junior-chamber.html">Junior Chamber</a>
+                </div>
+            </div>
+
+            <a href="help.html">Help</a>
+            <a href="contact.html" class="nav-contact">Contact</a>
+
+        </nav>
+    </div>
+</header>
+
+
+<main>
+
+    <!-- PAGE BANNER -->
+    <section class="registration-hero">
+        <div class="container">
+            <p class="eyebrow">JOIN THE NCCI NETWORK</p>
+            <h1>MEMBERSHIP REGISTRATION FORM</h1>
+
+            <p>
+                Take the first step towards becoming a member
+                of the Ndokwa Chamber of Commerce and Industry.
+                Complete the form below with accurate information.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- FORM INTRODUCTION -->
+    <section class="registration-intro">
+        <div class="container">
+
+            <div class="registration-notice">
+                <strong>Before you begin</strong>
+                <p>
+                    Please provide accurate information in all
+                    applicable fields. Companies should provide
+                    their CAC registration details, while individuals
+                    should provide the name of their professional
+                    association.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- REGISTRATION FORM -->
+    <section class="registration-section">
+        <div class="container">
+
+            <form id="ncci-registration-form">
+
+                <!-- SECTION 1 -->
+                <div class="registration-card">
+
+                    <div class="registration-card-heading">
+                        <span class="form-step">01</span>
+                        <div>
+                            <h2>Applicant Information</h2>
+                            <p>Provide your business or personal details.</p>
+                        </div>
+                    </div>
+
+                    <div class="registration-fields">
+
+                        <div class="form-field full-width">
+                            <label for="applicant-name">
+                                Full Name / Company Name
+                            </label>
+                            <input
+                                type="text"
+                                id="applicant-name"
+                                name="applicant_name"
+                                placeholder="Enter full name or registered company name"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="cac-number">
+                                CAC Registration Number
+                                <span>(Institutions only)</span>
+                            </label>
+                            <input
+                                type="text"
+                                id="cac-number"
+                                name="cac_registration_number"
+                                placeholder="Enter CAC number">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="association-name">
+                                Name of Association
+                                <span>(Individuals only)</span>
+                            </label>
+                            <input
+                                type="text"
+                                id="association-name"
+                                name="association_name"
+                                placeholder="Enter professional association">
+                        </div>
+
+                    </div>
+
+                    <div class="form-subheading">
+                        <h3>Nature of Business</h3>
+                        <p>Select the business activity that applies.</p>
+                    </div>
+
+                    <div class="business-type-options">
+
+                        <label class="business-type-option">
+                            <input type="checkbox" name="business_type[]" value="Manufacturing">
+                            <span>Manufacturing</span>
+                        </label>
+
+                        <label class="business-type-option">
+                            <input type="checkbox" name="business_type[]" value="Production">
+                            <span>Production</span>
+                        </label>
+
+                        <label class="business-type-option">
+                            <input type="checkbox" name="business_type[]" value="Services">
+                            <span>Services</span>
+                        </label>
+
+                    </div>
+
+                    <div class="registration-fields">
+
+                        <div class="form-field">
+                            <label for="sector">Sector</label>
+                            <input
+                                type="text"
+                                id="sector"
+                                name="sector"
+                                placeholder="Enter business sector"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="subsector">Subsector</label>
+                            <input
+                                type="text"
+                                id="subsector"
+                                name="subsector"
+                                placeholder="Enter subsector"
+                                required>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="business-address">Address</label>
+                            <textarea
+                                id="business-address"
+                                name="address"
+                                rows="3"
+                                placeholder="Enter business or residential address"
+                                required></textarea>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 2 -->
+                <div class="registration-card">
+
+                    <div class="registration-card-heading">
+                        <span class="form-step">02</span>
+                        <div>
+                            <h2>Contact Information</h2>
+                            <p>Provide details through which NCCI can reach you.</p>
+                        </div>
+                    </div>
+
+                    <div class="registration-fields">
+
+                        <div class="form-field">
+                            <label for="contact-person">Contact Person</label>
+                            <input
+                                type="text"
+                                id="contact-person"
+                                name="contact_person"
+                                placeholder="Enter contact person's name"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="department">Department</label>
+                            <input
+                                type="text"
+                                id="department"
+                                name="department"
+                                placeholder="Enter department">
+                        </div>
+
+                        <div class="form-field">
+                            <label for="telephone">Telephone Number</label>
+                            <input
+                                type="tel"
+                                id="telephone"
+                                name="telephone"
+                                placeholder="Enter telephone number"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="whatsapp">WhatsApp Number</label>
+                            <input
+                                type="tel"
+                                id="whatsapp"
+                                name="whatsapp"
+                                placeholder="Enter WhatsApp number">
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter a valid email address"
+                                required>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 3 -->
+                <div class="registration-card">
+
+                    <div class="registration-card-heading">
+                        <span class="form-step">03</span>
+                        <div>
+                            <h2>Membership Category and Annual Subscription</h2>
+                            <p>Select the appropriate category for your organisation or membership.</p>
+                        </div>
+                    </div>
+
+                    <p class="category-instruction">
+                        Select one membership category. The corresponding
+                        annual subscription fee is shown below.
+                    </p>
+
+                    <div class="category-table-wrap">
+
+                        <table class="registration-category-table">
+
+                            <thead>
+                                <tr>
+                                    <th>Select</th>
+                                    <th>Category</th>
+                                    <th>Description</th>
+                                    <th>Class</th>
+                                    <th>Annual Fee</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="A" data-fee="850000" required>
+                                    </td>
+                                    <td>A</td>
+                                    <td>Large-scale Enterprise</td>
+                                    <td>Diamond</td>
+                                    <td>₦850,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="B" data-fee="650000">
+                                    </td>
+                                    <td>B</td>
+                                    <td>Medium-scale Enterprise</td>
+                                    <td>Gold</td>
+                                    <td>₦650,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="C" data-fee="200000">
+                                    </td>
+                                    <td>C</td>
+                                    <td>Small-scale Enterprise</td>
+                                    <td>Silver</td>
+                                    <td>₦200,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="D" data-fee="100000">
+                                    </td>
+                                    <td>D</td>
+                                    <td>Micro-scale Enterprise</td>
+                                    <td>Bronze</td>
+                                    <td>₦100,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="E" data-fee="80000">
+                                    </td>
+                                    <td>E</td>
+                                    <td>Sole Proprietorship</td>
+                                    <td>Platinum</td>
+                                    <td>₦80,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="F" data-fee="50000">
+                                    </td>
+                                    <td>F</td>
+                                    <td>Association and NGO</td>
+                                    <td>Nickel</td>
+                                    <td>₦50,000</td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <input type="radio" name="membership_category"
+                                        value="G" data-fee="30000">
+                                    </td>
+                                    <td>G</td>
+                                    <td>Professional</td>
+                                    <td>Chrome</td>
+                                    <td>₦30,000</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <div class="selected-category-summary">
+                        <span>Selected annual subscription:</span>
+                        <strong id="selected-membership-fee">
+                            Please select a category
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION 4 -->
+                <div class="registration-card">
+
+                    <div class="registration-card-heading">
+                        <span class="form-step">04</span>
+                        <div>
+                            <h2>Payment Information</h2>
+                            <p>Corporate account details for membership subscription.</p>
+                        </div>
+                    </div>
+
+                    <div class="payment-details">
+
+                        <div class="payment-detail">
+                            <span>Account Name</span>
+                            <strong>Ndokwa Chamber of Commerce and Industry</strong>
+                        </div>
+
+                        <div class="payment-detail">
+                            <span>Bank</span>
+                            <strong>Keystone Bank</strong>
+                        </div>
+
+                        <div class="payment-detail">
+                            <span>Branch</span>
+                            <strong>Kwale</strong>
+                        </div>
+
+                        <div class="payment-detail">
+                            <span>Account Number</span>
+                            <strong>1012792310</strong>
+                        </div>
+
+                    </div>
+
+                    <p class="payment-note">
+                        The original NCCI template instructs applicants
+                        to pay the annual subscription fee into the
+                        corporate account above. Please follow NCCI's
+                        confirmation and approval process.
+                    </p>
+
+                </div>
+
+
+                <!-- SECTION 5 -->
+                <div class="registration-card">
+
+                    <div class="registration-card-heading">
+                        <span class="form-step">05</span>
+                        <div>
+                            <h2>Applicant Declaration</h2>
+                            <p>Confirm your application details.</p>
+                        </div>
+                    </div>
+
+                    <p class="declaration-text">
+                        I confirm that the information provided in this
+                        membership registration form is accurate and
+                        complete to the best of my knowledge. I understand
+                        that my application is subject to review and
+                        approval by the Ndokwa Chamber of Commerce
+                        and Industry.
+                    </p>
+
+                    <label class="declaration-checkbox">
+                        <input
+                            type="checkbox"
+                            name="declaration"
+                            value="Accepted"
+                            required>
+                        <span>
+                            I have read and agree to the declaration above.
+                        </span>
+                    </label>
+
+                    <div class="registration-fields signature-fields">
+
+                        <div class="form-field">
+                            <label for="applicant-signature">
+                                Applicant's Full Name (Electronic Signature)
+                            </label>
+                            <input
+                                type="text"
+                                id="applicant-signature"
+                                name="applicant_signature"
+                                placeholder="Type your full name"
+                                required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="application-date">Date</label>
+                            <input
+                                type="date"
+                                id="application-date"
+                                name="application_date"
+                                required>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SUBMISSION NOTICE -->
+                <div class="submission-notice">
+
+                    <strong>Online submission is being prepared</strong>
+
+                    <p>
+                        The application form is currently being designed.
+                        The online submission service will be connected
+                        before applicants can submit their applications.
+                    </p>
+
+                    <button type="button" disabled>
+                        Online Submission Coming Soon
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+
+<script src="js/script.js"></script>
+
+<script>
+    // DISPLAY SELECTED MEMBERSHIP FEE
+
+    const categoryOptions = document.querySelectorAll(
+        'input[name="membership_category"]'
+    );
+
+    const selectedFee = document.getElementById(
+        "selected-membership-fee"
+    );
+
+    categoryOptions.forEach(function(option) {
+
+        option.addEventListener("change", function() {
+
+            const fee = Number(this.dataset.fee);
+
+            selectedFee.textContent = "₦" + fee.toLocaleString("en-NG");
+
+        });
+
+    });
+</script>
+
+</body>
+</html>
