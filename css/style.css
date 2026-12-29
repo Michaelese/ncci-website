@@ -1607,3 +1607,133 @@ img {
     }
 
 }
+
+/* =====================================
+   NCCI ORGANIZATIONAL STRUCTURE
+===================================== */
+
+.org-chart {
+    max-width: 1050px;
+    margin: auto;
+    padding: 45px 30px;
+    background: var(--light-green);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 6px 22px rgba(0, 80, 40, 0.07);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.org-node {
+    width: 260px;
+    min-height: 65px;
+    padding: 16px 18px;
+    background: #ffffff;
+    color: var(--deep-green);
+    border: 2px solid var(--green);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    box-shadow: 0 3px 10px rgba(0, 80, 40, 0.06);
+    position: relative;
+    z-index: 1;
+}
+
+.org-general {
+    background: var(--deep-green);
+    color: #ffffff;
+    border-color: var(--deep-green);
+}
+
+.org-president {
+    background: var(--green);
+    color: #ffffff;
+    border-color: var(--green);
+    min-height: 72px;
+}
+
+.org-executive {
+    background: #ffffff;
+}
+
+.org-treasurer {
+    background: var(--deep-green);
+    color: #ffffff;
+    border-color: var(--deep-green);
+}
+
+.org-vertical-line {
+    width: 3px;
+    height: 38px;
+    background: var(--green);
+}
+
+.org-middle {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+}
+
+.org-middle .org-node {
+    width: 100%;
+}
+
+
+/* MOBILE ORGANIZATIONAL STRUCTURE */
+
+@media (max-width: 700px) {
+
+    .org-chart {
+        padding: 30px 15px;
+    }
+
+    .org-middle {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .org-middle .org-node {
+        max-width: 280px;
+        margin: auto;
+    }
+
+    .org-node {
+        width: 100%;
+        max-width: 280px;
+        min-height: 60px;
+        font-size: 13px;
+    }
+
+    .org-middle .org-node {
+        margin-bottom: 0;
+    }
+
+    .org-middle .org-node:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        width: 3px;
+        height: 20px;
+        background: var(--green);
+        bottom: -20px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .org-middle .org-node {
+        margin-bottom: 20px;
+    }
+
+    .org-middle .org-node:last-child {
+        margin-bottom: 0;
+    }
+
+}
