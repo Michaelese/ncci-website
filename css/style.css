@@ -2147,3 +2147,40 @@ img {
     }
 
 }
+
+/* TEXT-ONLY SERVICE OVERVIEW CARDS */
+
+.service-card {
+    min-height: 125px;
+    justify-content: center;
+    background: #ffffff;
+    border-top: 4px solid var(--green);
+}
+
+.service-card-content {
+    padding: 22px;
+    justify-content: center;
+}
+
+.service-card h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.service-card:hover {
+    background: var(--light-green);
+}
+
+@media (max-width: 600px) {
+    .service-card {
+        min-height: 115px;
+    }
+
+    .service-card-content {
+        padding: 16px 12px;
+    }
+
+    .service-card h3 {
+        font-size: 13px;
+    }
+}
