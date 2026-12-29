@@ -1737,3 +1737,413 @@ img {
     }
 
 }
+
+/* =========================================
+   NCCI OUR SERVICES PAGE
+========================================= */
+
+/* SERVICES BANNER */
+
+.services-banner {
+    background: linear-gradient(120deg, #006B3C, #018345);
+    color: #ffffff;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.services-banner .eyebrow {
+    color: var(--lime);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.services-banner h1 {
+    font-size: clamp(30px, 5vw, 46px);
+    margin-bottom: 15px;
+}
+
+.services-banner-text {
+    max-width: 700px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* SERVICES OVERVIEW */
+
+.services-overview {
+    padding: 75px 0;
+    background: #f5faf7;
+}
+
+.services-intro {
+    max-width: 800px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.services-intro h2 {
+    color: var(--deep-green);
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.35;
+    margin-bottom: 16px;
+}
+
+.services-intro p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+
+/* SERVICE CARDS */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    text-decoration: none;
+    box-shadow: 0 4px 15px rgba(0, 80, 40, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 80, 40, 0.12);
+}
+
+.service-card img {
+    display: block;
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    background: var(--light-green);
+}
+
+.service-card-content {
+    padding: 20px 17px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.service-card h3 {
+    color: var(--deep-green);
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.service-card-content span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    margin-top: auto;
+}
+
+
+/* DETAILED SERVICE SECTIONS */
+
+.service-detail {
+    padding: 75px 0;
+    background: #ffffff;
+    scroll-margin-top: 100px;
+}
+
+.service-detail-alt {
+    background: #f5faf7;
+}
+
+.service-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.service-detail-grid.reverse .service-detail-image {
+    order: 2;
+}
+
+.service-detail-grid.reverse .service-detail-content {
+    order: 1;
+}
+
+.service-detail-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 13px;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    box-shadow: 0 7px 22px rgba(0, 80, 40, 0.08);
+}
+
+.service-detail-image img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    background: #ffffff;
+}
+
+.service-detail-content h2 {
+    color: var(--deep-green);
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.35;
+    margin-bottom: 20px;
+}
+
+.service-detail-content p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 17px;
+}
+
+.service-subheading {
+    color: var(--green);
+    font-size: 19px;
+    margin: -8px 0 17px;
+}
+
+
+/* DOCUMENTATION LIST */
+
+.service-list {
+    padding-left: 22px;
+    margin: 18px 0;
+}
+
+.service-list li {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 9px;
+}
+
+.service-list li::marker {
+    color: var(--green);
+}
+
+
+/* EMBASSY LINKS */
+
+.embassy-links {
+    margin-top: 25px;
+    padding: 22px;
+    background: var(--light-green);
+    border-left: 4px solid var(--green);
+    border-radius: 8px;
+}
+
+.embassy-links h3 {
+    color: var(--deep-green);
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 12px 0 7px;
+}
+
+.embassy-links a {
+    display: inline-block;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+    text-decoration: none;
+}
+
+.embassy-links a:hover {
+    text-decoration: underline;
+}
+
+
+/* ANNUAL EVENTS */
+
+.annual-events-section {
+    padding: 75px 0;
+    background: var(--light-green);
+    scroll-margin-top: 100px;
+}
+
+.annual-events-heading {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.annual-events-heading h2 {
+    color: var(--deep-green);
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.annual-events-heading h3 {
+    color: var(--green);
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.annual-events-heading p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.annual-events-image {
+    max-width: 850px;
+    margin: auto;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 80, 40, 0.07);
+}
+
+.annual-events-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
+}
+
+.annual-events-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 13px;
+    max-width: 950px;
+    margin: 30px auto 0;
+}
+
+.annual-events-list div {
+    padding: 17px 10px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--deep-green);
+    text-align: center;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-detail-grid {
+        gap: 30px;
+    }
+
+    .service-detail-image img {
+        height: 310px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .services-banner {
+        padding: 50px 18px;
+    }
+
+    .services-overview,
+    .service-detail,
+    .annual-events-section {
+        padding: 45px 0;
+    }
+
+    .services-intro {
+        margin-bottom: 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .service-card img {
+        height: 115px;
+    }
+
+    .service-card-content {
+        padding: 14px 11px;
+    }
+
+    .service-card h3 {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    .service-card-content span {
+        font-size: 11px;
+    }
+
+    .service-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .service-detail-grid.reverse .service-detail-image,
+    .service-detail-grid.reverse .service-detail-content {
+        order: initial;
+    }
+
+    .service-detail-image img {
+        height: auto;
+        max-height: 300px;
+    }
+
+    .service-detail-content h2 {
+        font-size: 24px;
+    }
+
+    .service-detail-content p {
+        font-size: 14px;
+    }
+
+    .annual-events-image {
+        padding: 8px;
+    }
+
+    .annual-events-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .annual-events-list div:last-child {
+        grid-column: 1 / -1;
+    }
+
+}
