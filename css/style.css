@@ -1335,3 +1335,275 @@ img {
     font-weight: 800;
     line-height: 1.5;
 }
+
+/* =====================================
+   OFFICERS OF THE CHAMBER
+===================================== */
+
+.officers-banner {
+    background: linear-gradient(120deg, #006B3C, #018345);
+    color: #ffffff;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.officers-banner p {
+    color: var(--lime);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.officers-banner h1 {
+    font-size: clamp(27px, 4vw, 43px);
+    margin-bottom: 12px;
+}
+
+.officers-banner span {
+    font-size: 17px;
+}
+
+
+/* SECTION HEADINGS */
+
+.officers-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.officers-heading span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.officers-heading h2 {
+    color: var(--deep-green);
+    font-size: clamp(24px, 3vw, 32px);
+    margin: 12px 0;
+}
+
+.officers-heading p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+
+/* HONORARY MEMBER */
+
+.honorary-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+.honorary-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: var(--light-green);
+    border: 1px solid var(--line);
+    border-left: 6px solid var(--green);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0, 80, 40, 0.06);
+}
+
+.officer-symbol {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--green);
+    border: 4px solid var(--lime);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.officer-details h3 {
+    color: var(--deep-green);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.officer-details p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.officer-position {
+    display: inline-block;
+    background: var(--green);
+    color: #ffffff;
+    padding: 7px 13px;
+    border-radius: 5px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* EXECUTIVE BOARD */
+
+.executive-section {
+    padding: 65px 0;
+    background: #f5faf7;
+}
+
+.executive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.executive-card {
+    padding: 30px 20px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 80, 40, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.executive-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 22px rgba(0, 80, 40, 0.10);
+}
+
+.executive-symbol {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--light-green);
+    border: 2px solid var(--green);
+    color: var(--deep-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.executive-card h3 {
+    color: var(--deep-green);
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.executive-card span {
+    display: inline-block;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.president-card {
+    border-top: 5px solid var(--green);
+}
+
+
+/* ORGANIZATIONAL STRUCTURE */
+
+.organizational-section {
+    padding: 65px 0;
+    background: #ffffff;
+}
+
+.organizational-image {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 80, 40, 0.06);
+}
+
+.organizational-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 850px) {
+
+    .executive-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .officers-banner {
+        padding: 45px 15px;
+    }
+
+    .honorary-section,
+    .executive-section,
+    .organizational-section {
+        padding: 40px 0;
+    }
+
+    .honorary-card {
+        padding: 22px 17px;
+        gap: 15px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .officer-symbol {
+        width: 75px;
+        height: 75px;
+    }
+
+    .officer-details h3 {
+        font-size: 18px;
+    }
+
+    .executive-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .executive-card {
+        padding: 22px 10px;
+    }
+
+    .executive-card h3 {
+        font-size: 13px;
+    }
+
+    .executive-card span {
+        font-size: 12px;
+    }
+
+    .executive-symbol {
+        width: 55px;
+        height: 55px;
+        font-size: 16px;
+    }
+
+    .organizational-image {
+        padding: 10px;
+    }
+
+}
