@@ -3224,3 +3224,142 @@ img {
     }
 
 }
+
+/* =====================================
+   NCCI PROPERTY REGISTRATION FORM
+===================================== */
+
+.re-form-intro {
+    text-align: center;
+    color: var(--muted);
+    margin: 10px auto 25px;
+    max-width: 650px;
+    line-height: 1.7;
+}
+
+.re-notice {
+    background: var(--light-green);
+    border-left: 4px solid var(--green);
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 8px;
+    color: var(--ink);
+}
+
+.re-notice strong {
+    color: var(--deep-green);
+    display: block;
+    margin-bottom: 7px;
+}
+
+.re-notice p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+.re-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.re-form-grid .re-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.re-form-grid .re-field.full {
+    grid-column: 1 / -1;
+}
+
+.re-form-grid label {
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 14px;
+}
+
+.re-form-grid input,
+.re-form-grid select,
+.re-form-grid textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.re-form-grid input:focus,
+.re-form-grid select:focus,
+.re-form-grid textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(1, 131, 69, 0.10);
+}
+
+.re-form-grid textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.re-form-grid input[type="file"] {
+    padding: 12px;
+    background: var(--light-green);
+    cursor: pointer;
+}
+
+.re-form-grid small {
+    color: var(--muted);
+    line-height: 1.6;
+    font-size: 12px;
+}
+
+.re-submit-area {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.re-submit-btn {
+    background: var(--green);
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 15px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: not-allowed;
+    opacity: 0.75;
+}
+
+.re-submit-area p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 13px;
+}
+
+@media (max-width: 650px) {
+    .re-form-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .re-form-grid .re-field.full {
+        grid-column: auto;
+    }
+
+    .re-notice {
+        padding: 15px;
+    }
+
+    .re-submit-btn {
+        width: 100%;
+        padding: 14px 15px;
+    }
+}
