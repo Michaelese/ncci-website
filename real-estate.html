@@ -215,65 +215,171 @@
     </p>
 </div>
 
-</section><section class="re-section">
+
+<section class="re-section">
     <div class="container">
-        <h2>Register Your Property for Listing</h2>    <p class="re-intro">
-        Are you involved in any of these real estate businesses?
-        NCCI provides a platform to showcase property-related businesses
-        and connect with potential clients.
-    </p>
 
-    <div class="re-property-types">
-        <div class="re-type">Landed Property</div>
-        <div class="re-type">Residential</div>
-        <div class="re-type">Commercial</div>
-        <div class="re-type">Industrial</div>
-        <div class="re-type">Mortgage</div>
-        <div class="re-type">Architects</div>
-        <div class="re-type">Surveyors</div>
-        <div class="re-type">Building and Construction</div>
-    </div>
+        <h2>Register Your Property for Listing</h2>
 
-    <div class="re-registration">
-        <div class="re-registration-inner">
-            <h2>Register Your Property</h2>
-            <p style="text-align:center;">
-                Register now and reach out to your target client!
-            </p>
+        <p class="re-intro">
+            Are you a property owner, real estate professional,
+            developer or service provider? Register with NCCI
+            to showcase your property and connect with potential clients.
+        </p>
 
-            <div class="re-fields">
-                <div class="re-field">
-                    <strong>1. Company Name</strong>
-                    Company or business name
+        <div class="re-property-types">
+            <div class="re-type">Landed Property</div>
+            <div class="re-type">Residential</div>
+            <div class="re-type">Commercial</div>
+            <div class="re-type">Industrial</div>
+            <div class="re-type">Mortgage</div>
+            <div class="re-type">Architects</div>
+            <div class="re-type">Surveyors</div>
+            <div class="re-type">Building and Construction</div>
+        </div>
+
+        <div class="re-registration">
+            <div class="re-registration-inner">
+
+                <h2>Property Registration Form</h2>
+
+                <p class="re-form-intro">
+                    Complete the form below to submit your property
+                    for consideration on the NCCI marketplace.
+                </p>
+
+                <div class="re-notice">
+                    <strong>Important Notice</strong>
+                    <p>
+                        All property submissions are subject to
+                        verification and approval by NCCI.
+                        Your property will only appear on the
+                        marketplace after approval.
+                    </p>
                 </div>
 
-                <div class="re-field">
-                    <strong>2. Property Description</strong>
-                    Details of the property
-                </div>
+                <form id="propertyRegistrationForm">
 
-                <div class="re-field">
-                    <strong>3. Transaction Details</strong>
-                    Sale, purchase or lease details
-                </div>
+                    <div class="re-form-grid">
 
-                <div class="re-field">
-                    <strong>4. Phone Number</strong>
-                    Contact phone number
-                </div>
+                        <div class="re-field">
+                            <label for="companyName">Company / Owner's Name *</label>
+                            <input type="text" id="companyName"
+                                name="company_name" required
+                                placeholder="Enter company or owner's name">
+                        </div>
 
-                <div class="re-field full">
-                    <strong>5. Email</strong>
-                    Business email address
-                </div>
-            </div>
+                        <div class="re-field">
+                            <label for="propertyCategory">Property Category *</label>
+                            <select id="propertyCategory"
+                                name="property_category" required>
+                                <option value="">Select category</option>
+                                <option>Landed Property</option>
+                                <option>Residential</option>
+                                <option>Commercial</option>
+                                <option>Industrial</option>
+                                <option>Mortgage</option>
+                                <option>Architects</option>
+                                <option>Surveyors</option>
+                                <option>Building and Construction</option>
+                            </select>
+                        </div>
 
-            <div class="re-cta">
-                <a href="contact.html">Contact NCCI to Register</a>
+                        <div class="re-field">
+                            <label for="propertyTitle">Property Title *</label>
+                            <input type="text" id="propertyTitle"
+                                name="property_title" required
+                                placeholder="Enter property title">
+                        </div>
+
+                        <div class="re-field">
+                            <label for="transactionType">Transaction Type *</label>
+                            <select id="transactionType"
+                                name="transaction_type" required>
+                                <option value="">Select transaction</option>
+                                <option>For Sale</option>
+                                <option>For Lease</option>
+                                <option>For Rent</option>
+                            </select>
+                        </div>
+
+                        <div class="re-field full">
+                            <label for="propertyDescription">
+                                Property Description *
+                            </label>
+                            <textarea id="propertyDescription"
+                                name="property_description" rows="5"
+                                required
+                                placeholder="Describe the property, its features and facilities"></textarea>
+                        </div>
+
+                        <div class="re-field">
+                            <label for="propertyLocation">Property Location *</label>
+                            <input type="text" id="propertyLocation"
+                                name="property_location" required
+                                placeholder="Town, LGA and State">
+                        </div>
+
+                        <div class="re-field">
+                            <label for="propertyPrice">Asking Price</label>
+                            <input type="text" id="propertyPrice"
+                                name="price"
+                                placeholder="Enter asking price">
+                        </div>
+
+                        <div class="re-field">
+                            <label for="phoneNumber">Phone Number *</label>
+                            <input type="tel" id="phoneNumber"
+                                name="phone" required
+                                placeholder="Enter contact phone number">
+                        </div>
+
+                        <div class="re-field">
+                            <label for="emailAddress">Email Address *</label>
+                            <input type="email" id="emailAddress"
+                                name="email" required
+                                placeholder="Enter email address">
+                        </div>
+
+                        <div class="re-field full">
+                            <label for="propertyImages">
+                                Upload Property Images *
+                            </label>
+                            <input type="file" id="propertyImages"
+                                name="property_images"
+                                accept="image/jpeg,image/png,image/webp"
+                                multiple required>
+                            <small>
+                                You can select multiple JPG, PNG or WebP images.
+                                Maximum file size and upload limits will be
+                                confirmed when the submission system is connected.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <div class="re-submit-area">
+                        <button type="button" disabled
+                            class="re-submit-btn"
+                            title="Online submissions will be enabled after backend setup">
+                            Online Registration Coming Soon
+                        </button>
+
+                        <p>
+                            Online submission will be activated after
+                            NCCI's secure registration and review system
+                            is completed.
+                        </p>
+                    </div>
+
+                </form>
+
             </div>
         </div>
+
     </div>
-</div>
+</section>
+    
 
 </section><section class="re-section" style="background:#f6faf7;">
     <div class="container">
